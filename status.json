@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-03T18:54:49+00:00",
+  "server_time": "2026-12-03T20:56:04+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
@@ -12,37 +12,37 @@
   },
   "broker": {
     "connected": true,
-    "detail": "Letzter Bot-Lauf mit Broker: 19:54 Uhr"
+    "detail": "Letzter Bot-Lauf mit Broker: 21:15 Uhr"
   },
   "account": {
-    "equity_usd": 6033.92,
-    "equity_eur": 5573.05,
+    "equity_usd": 6037.6,
+    "equity_eur": 5576.45,
     "fx": 0.9236,
     "source": "bot"
   },
   "today": {
     "date": "2026-12-03",
-    "status": "ACTIVE",
-    "reason": "LONG eröffnet: 16 x SPY, Stop 732.84, Ziel 743.76"
+    "status": "WIN",
+    "reason": "Zwangsschluss vor Börsenende: +37.60 USD"
   },
   "trade": {
     "date": "2026-12-03",
     "mode": "paper",
     "side": "LONG",
     "qty": 16,
-    "status": "OPEN",
+    "status": "CLOSED",
     "entry_price": 736.46,
     "stop_price": 732.84,
     "take_profit": 743.76,
     "entry_time_utc": "2026-12-03T15:57:05+00:00",
-    "exit_time_utc": null,
-    "exit_price": null,
-    "exit_reason": null,
+    "exit_time_utc": "2026-12-03T20:56:03+00:00",
+    "exit_price": 738.81,
+    "exit_reason": "FORCED",
     "bonus": 0,
     "risk_eur": 53.79,
     "potential_eur": 107.58,
-    "current_price": null,
-    "pnl_eur": null
+    "current_price": 738.81,
+    "pnl_eur": 34.73
   },
   "evaluation": {
     "bar_end_utc": "2026-12-03T15:55:00+00:00",
@@ -56,28 +56,30 @@
     "action": "ENTERED"
   },
   "stats": {
-    "trades": 0,
-    "wins": 0,
+    "trades": 1,
+    "wins": 1,
     "losses": 0,
     "flat": 0,
-    "winrate": 0.0,
-    "total_pnl": 0,
-    "total_return_pct": 0.0,
-    "avg_win": 0.0,
+    "winrate": 100.0,
+    "total_pnl": 34.728112,
+    "total_return_pct": 0.6266666666666667,
+    "avg_win": 34.728112,
     "avg_loss": 0.0,
     "profit_factor": null
   },
-  "curve": [],
+  "curve": [
+    34.73
+  ],
   "history": [
     {
       "date": "2026-12-03",
-      "status": "ACTIVE",
+      "status": "WIN",
       "side": "LONG",
       "entry": 736.46,
-      "exit": null,
-      "pnl_eur": null,
-      "reason": "LONG eröffnet: 16 x SPY, Stop 732.84, Ziel 743.76",
-      "exit_reason": null
+      "exit": 738.81,
+      "pnl_eur": 34.73,
+      "reason": "Zwangsschluss vor Börsenende: +37.60 USD",
+      "exit_reason": "FORCED"
     },
     {
       "date": "2026-11-26",
@@ -91,6 +93,12 @@
     }
   ],
   "events": [
+    {
+      "ts_utc": "2026-12-03T20:56:04+00:00",
+      "level": "info",
+      "source": "engine",
+      "message": "Trade 2026-12-03 abgeschlossen (FORCED): +37.60 USD"
+    },
     {
       "ts_utc": "2026-12-03T15:57:07+00:00",
       "level": "info",
