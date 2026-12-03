@@ -1,32 +1,60 @@
 {
-  "server_time": "2026-11-26T21:18:47+00:00",
+  "server_time": "2026-12-03T15:57:07+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
-    "status": "closed",
-    "label": "Börse geschlossen",
-    "open": "2026-11-26T14:30:00+00:00",
-    "close": "2026-11-26T21:00:00+00:00",
-    "entry_end": "2026-11-26T16:00:00+00:00",
-    "force_close_at": "2026-11-26T20:55:00+00:00"
+    "status": "open",
+    "label": "Börse geöffnet bis 22:00 Uhr",
+    "open": "2026-12-03T14:30:00+00:00",
+    "close": "2026-12-03T21:00:00+00:00",
+    "entry_end": "2026-12-03T16:00:00+00:00",
+    "force_close_at": "2026-12-03T20:55:00+00:00"
   },
   "broker": {
-    "connected": false,
-    "detail": "Noch kein Bot-Lauf"
+    "connected": true,
+    "detail": "Letzter Bot-Lauf mit Broker: 16:57 Uhr"
   },
   "account": {
-    "equity_usd": 100000.0,
-    "equity_eur": 91116.0,
-    "fx": 0.9112,
+    "equity_usd": 6000.0,
+    "equity_eur": 5541.72,
+    "fx": 0.9236,
     "source": "bot"
   },
   "today": {
-    "date": "2026-11-26",
-    "status": "CLOSED",
-    "reason": "Börse geschlossen (Wochenende/Feiertag)"
+    "date": "2026-12-03",
+    "status": "ACTIVE",
+    "reason": "LONG eröffnet: 16 x SPY, Stop 732.84, Ziel 743.76"
   },
-  "trade": null,
-  "evaluation": null,
+  "trade": {
+    "date": "2026-12-03",
+    "mode": "paper",
+    "side": "LONG",
+    "qty": 16,
+    "status": "OPEN",
+    "entry_price": 736.46,
+    "stop_price": 732.84,
+    "take_profit": 743.76,
+    "entry_time_utc": "2026-12-03T15:57:05+00:00",
+    "exit_time_utc": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "bonus": 0,
+    "risk_eur": 53.79,
+    "potential_eur": 107.58,
+    "current_price": null,
+    "pnl_eur": null
+  },
+  "evaluation": {
+    "bar_end_utc": "2026-12-03T15:55:00+00:00",
+    "close": 736.56,
+    "sma": 735.8988888888889,
+    "vwap": 735.2392553351257,
+    "bb_upper": 739.3239548254778,
+    "bb_lower": 732.8380451745222,
+    "side": "LONG",
+    "note": "Close 736.56 über SMA9 735.90 und VWAP 735.24 -> LONG",
+    "action": "ENTERED"
+  },
   "stats": {
     "trades": 0,
     "wins": 0,
@@ -42,6 +70,16 @@
   "curve": [],
   "history": [
     {
+      "date": "2026-12-03",
+      "status": "ACTIVE",
+      "side": "LONG",
+      "entry": 736.46,
+      "exit": null,
+      "pnl_eur": null,
+      "reason": "LONG eröffnet: 16 x SPY, Stop 732.84, Ziel 743.76",
+      "exit_reason": null
+    },
+    {
       "date": "2026-11-26",
       "status": "CLOSED",
       "side": null,
@@ -52,7 +90,14 @@
       "exit_reason": null
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "ts_utc": "2026-12-03T15:57:07+00:00",
+      "level": "info",
+      "source": "engine",
+      "message": "LONG 16 x SPY (paper), Stop 732.84, Ziel 743.76"
+    }
+  ],
   "live": false,
   "risk": {
     "risk_pct": 1.0,
