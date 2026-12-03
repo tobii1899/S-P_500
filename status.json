@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-03T18:20:17+00:00",
+  "server_time": "2026-12-03T18:54:49+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
@@ -12,11 +12,11 @@
   },
   "broker": {
     "connected": true,
-    "detail": "Letzter Bot-Lauf mit Broker: 19:20 Uhr"
+    "detail": "Letzter Bot-Lauf mit Broker: 19:54 Uhr"
   },
   "account": {
-    "equity_usd": 6024.96,
-    "equity_eur": 5564.77,
+    "equity_usd": 6033.92,
+    "equity_eur": 5573.05,
     "fx": 0.9236,
     "source": "bot"
   },
