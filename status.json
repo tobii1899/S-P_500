@@ -1,60 +1,32 @@
 {
-  "server_time": "2026-12-03T20:56:27+00:00",
+  "server_time": "2026-12-17T20:40:07+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
     "status": "open",
     "label": "Börse geöffnet bis 22:00 Uhr",
-    "open": "2026-12-03T14:30:00+00:00",
-    "close": "2026-12-03T21:00:00+00:00",
-    "entry_end": "2026-12-03T16:00:00+00:00",
-    "force_close_at": "2026-12-03T20:55:00+00:00"
+    "open": "2026-12-17T14:30:00+00:00",
+    "close": "2026-12-17T21:00:00+00:00",
+    "entry_end": "2026-12-17T16:00:00+00:00",
+    "force_close_at": "2026-12-17T20:55:00+00:00"
   },
   "broker": {
     "connected": true,
-    "detail": "Letzter Bot-Lauf mit Broker: 21:56 Uhr"
+    "detail": "Letzter Bot-Lauf mit Broker: 21:40 Uhr"
   },
   "account": {
-    "equity_usd": 6037.6,
-    "equity_eur": 5576.45,
-    "fx": 0.9236,
+    "equity_usd": 6037.34,
+    "equity_eur": 5636.58,
+    "fx": 0.9336,
     "source": "bot"
   },
   "today": {
-    "date": "2026-12-03",
-    "status": "WIN",
-    "reason": "Zwangsschluss vor Börsenende: +37.60 USD"
+    "date": "2026-12-17",
+    "status": "NO_TRADE",
+    "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)"
   },
-  "trade": {
-    "date": "2026-12-03",
-    "mode": "paper",
-    "side": "LONG",
-    "qty": 16,
-    "status": "CLOSED",
-    "entry_price": 736.46,
-    "stop_price": 732.84,
-    "take_profit": 743.76,
-    "entry_time_utc": "2026-12-03T15:57:05+00:00",
-    "exit_time_utc": "2026-12-03T20:56:03+00:00",
-    "exit_price": 738.81,
-    "exit_reason": "FORCED",
-    "bonus": 0,
-    "risk_eur": 53.79,
-    "potential_eur": 107.58,
-    "current_price": 738.81,
-    "pnl_eur": 34.73
-  },
-  "evaluation": {
-    "bar_end_utc": "2026-12-03T15:55:00+00:00",
-    "close": 736.56,
-    "sma": 735.8988888888889,
-    "vwap": 735.2392553351257,
-    "bb_upper": 739.3239548254778,
-    "bb_lower": 732.8380451745222,
-    "side": "LONG",
-    "note": "Close 736.56 über SMA9 735.90 und VWAP 735.24 -> LONG",
-    "action": "ENTERED"
-  },
+  "trade": null,
+  "evaluation": null,
   "stats": {
     "trades": 1,
     "wins": 1,
@@ -62,7 +34,7 @@
     "flat": 0,
     "winrate": 100.0,
     "total_pnl": 34.728112,
-    "total_return_pct": 0.6266666666666667,
+    "total_return_pct": 0.6199544425640696,
     "avg_win": 34.728112,
     "avg_loss": 0.0,
     "profit_factor": null
@@ -71,6 +43,16 @@
     34.73
   ],
   "history": [
+    {
+      "date": "2026-12-17",
+      "status": "NO_TRADE",
+      "side": null,
+      "entry": null,
+      "exit": null,
+      "pnl_eur": null,
+      "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)",
+      "exit_reason": null
+    },
     {
       "date": "2026-12-03",
       "status": "WIN",
