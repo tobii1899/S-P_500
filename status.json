@@ -1,10 +1,10 @@
 {
-  "server_time": "2026-12-18T20:39:48+00:00",
+  "server_time": "2026-12-18T21:13:49+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
-    "status": "open",
-    "label": "Börse geöffnet bis 22:00 Uhr",
+    "status": "closed",
+    "label": "Börse geschlossen",
     "open": "2026-12-18T14:30:00+00:00",
     "close": "2026-12-18T21:00:00+00:00",
     "entry_end": "2026-12-18T16:00:00+00:00",
@@ -12,12 +12,12 @@
   },
   "broker": {
     "connected": true,
-    "detail": "Letzter Bot-Lauf mit Broker: 21:39 Uhr"
+    "detail": "Letzter Bot-Lauf mit Broker: 22:13 Uhr"
   },
   "account": {
     "equity_usd": 6037.34,
-    "equity_eur": 5636.58,
-    "fx": 0.9336,
+    "equity_eur": 5640.26,
+    "fx": 0.9342,
     "source": "bot"
   },
   "today": {
@@ -34,7 +34,7 @@
     "flat": 0,
     "winrate": 100.0,
     "total_pnl": 34.728112,
-    "total_return_pct": 0.6199544425640696,
+    "total_return_pct": 0.6195496469463266,
     "avg_win": 34.728112,
     "avg_loss": 0.0,
     "profit_factor": null
