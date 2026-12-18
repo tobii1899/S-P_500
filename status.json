@@ -1,18 +1,18 @@
 {
-  "server_time": "2026-12-17T21:20:41+00:00",
+  "server_time": "2026-12-18T20:39:48+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
-    "status": "closed",
-    "label": "Börse geschlossen",
-    "open": "2026-12-17T14:30:00+00:00",
-    "close": "2026-12-17T21:00:00+00:00",
-    "entry_end": "2026-12-17T16:00:00+00:00",
-    "force_close_at": "2026-12-17T20:55:00+00:00"
+    "status": "open",
+    "label": "Börse geöffnet bis 22:00 Uhr",
+    "open": "2026-12-18T14:30:00+00:00",
+    "close": "2026-12-18T21:00:00+00:00",
+    "entry_end": "2026-12-18T16:00:00+00:00",
+    "force_close_at": "2026-12-18T20:55:00+00:00"
   },
   "broker": {
     "connected": true,
-    "detail": "Letzter Bot-Lauf mit Broker: 22:20 Uhr"
+    "detail": "Letzter Bot-Lauf mit Broker: 21:39 Uhr"
   },
   "account": {
     "equity_usd": 6037.34,
@@ -21,7 +21,7 @@
     "source": "bot"
   },
   "today": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "status": "NO_TRADE",
     "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)"
   },
@@ -43,6 +43,16 @@
     34.73
   ],
   "history": [
+    {
+      "date": "2026-12-18",
+      "status": "NO_TRADE",
+      "side": null,
+      "entry": null,
+      "exit": null,
+      "pnl_eur": null,
+      "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)",
+      "exit_reason": null
+    },
     {
       "date": "2026-12-17",
       "status": "NO_TRADE",
