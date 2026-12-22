@@ -1,27 +1,27 @@
 {
-  "server_time": "2026-12-18T21:13:49+00:00",
+  "server_time": "2026-12-22T21:36:33+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
     "status": "closed",
     "label": "Börse geschlossen",
-    "open": "2026-12-18T14:30:00+00:00",
-    "close": "2026-12-18T21:00:00+00:00",
-    "entry_end": "2026-12-18T16:00:00+00:00",
-    "force_close_at": "2026-12-18T20:55:00+00:00"
+    "open": "2026-12-22T14:30:00+00:00",
+    "close": "2026-12-22T21:00:00+00:00",
+    "entry_end": "2026-12-22T16:00:00+00:00",
+    "force_close_at": "2026-12-22T20:55:00+00:00"
   },
   "broker": {
     "connected": true,
-    "detail": "Letzter Bot-Lauf mit Broker: 22:13 Uhr"
+    "detail": "Letzter Bot-Lauf mit Broker: 22:36 Uhr"
   },
   "account": {
     "equity_usd": 6037.34,
-    "equity_eur": 5640.26,
-    "fx": 0.9342,
+    "equity_eur": 5647.63,
+    "fx": 0.9355,
     "source": "bot"
   },
   "today": {
-    "date": "2026-12-18",
+    "date": "2026-12-22",
     "status": "NO_TRADE",
     "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)"
   },
@@ -34,7 +34,7 @@
     "flat": 0,
     "winrate": 100.0,
     "total_pnl": 34.728112,
-    "total_return_pct": 0.6195496469463266,
+    "total_return_pct": 0.6187416394961428,
     "avg_win": 34.728112,
     "avg_loss": 0.0,
     "profit_factor": null
@@ -43,6 +43,16 @@
     34.73
   ],
   "history": [
+    {
+      "date": "2026-12-22",
+      "status": "NO_TRADE",
+      "side": null,
+      "entry": null,
+      "exit": null,
+      "pnl_eur": null,
+      "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)",
+      "exit_reason": null
+    },
     {
       "date": "2026-12-18",
       "status": "NO_TRADE",
