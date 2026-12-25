@@ -1,14 +1,14 @@
 {
-  "server_time": "2026-12-24T21:22:27+00:00",
+  "server_time": "2026-12-25T21:24:24+00:00",
   "mode": "paper",
   "mode_label": "Paper Trading",
   "market": {
     "status": "closed",
     "label": "Börse geschlossen",
-    "open": "2026-12-24T14:30:00+00:00",
-    "close": "2026-12-24T18:00:00+00:00",
-    "entry_end": "2026-12-24T16:00:00+00:00",
-    "force_close_at": "2026-12-24T17:55:00+00:00"
+    "open": "2026-12-25T14:30:00+00:00",
+    "close": "2026-12-25T21:00:00+00:00",
+    "entry_end": "2026-12-25T16:00:00+00:00",
+    "force_close_at": "2026-12-25T20:55:00+00:00"
   },
   "broker": {
     "connected": true,
@@ -21,9 +21,9 @@
     "source": "bot"
   },
   "today": {
-    "date": "2026-12-24",
-    "status": "NO_TRADE",
-    "reason": "Kein Einstieg im Zeitfenster (in diesem Fenster lief kein Bot)"
+    "date": "2026-12-25",
+    "status": "CLOSED",
+    "reason": "Keine Bot-Daten für diesen Tag"
   },
   "trade": null,
   "evaluation": null,
